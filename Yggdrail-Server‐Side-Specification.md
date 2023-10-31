@@ -19,7 +19,7 @@ Unless otherwise specified, all requests and responses should be in JSON formatï
 All APIs should use the HTTPS protocol.
 
 ## Error message format
-```json
+```javascript
 {
 	"error":"a brief description of the exception (machine readable)",
 	"errorMessage":"detailed explain of the exception (human readable)",
@@ -60,7 +60,7 @@ where ID should be a *trimmed UUID*. The email address may be modified, but it n
 
 #### Serializing account information
 The serialized data of account information should match with the following format:
-```json
+```javascript
 {
 	"id":"Account's ID",
 	"properties":[ // Account's attributes (Array, each element stands for an attribute)
@@ -114,7 +114,7 @@ Implementations in other languagesï¼š
 
 #### Serializing profile information
 The serialized data of account information should match with the following format:
-```json
+```javascript
 {
 	"id":"Profile UUID (Trimmed)",
 	"name":"Profile name",
