@@ -31,8 +31,8 @@ When encountering the exceptions stated in this standard, the error message retu
 
 The following table lists error messages of common exceptions. Unless otherwise specified, `cause` is not used.
 
-**Non-standard** The error message in this situation can only be speculated due to the fact that it is impossible to trigger this exception.
-**Undefined** The term is unspecified and implementation defined.
+- **Non-standard** The error message in this situation can only be speculated due to the fact that it is impossible to trigger this exception.
+- **Undefined** The term is unspecified and implementation defined.
 
 |Situation|HTTP Status Code|Error|Error Message|
 |------------------|----------------|-----|-------------|
