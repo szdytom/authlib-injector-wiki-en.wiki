@@ -1,34 +1,38 @@
-## 简介
-该项目的目标：
- * 为修改 Minecraft ，使其使用自定义 Yggdrasil 服务提供工具
- * 为自定义 Yggdrasil 服务端、使用自定义 Yggdrasil 服务的启动器提供技术规范
- * 为玩家提供统一的非 Mojang 游戏外登录体验
-   * 玩家可以使用任意实现该规范的启动器，登录任意实现该规范的 Yggdrasil 服务
+This is a English translation of the [authlib-injector's Wiki](https://github.com/yushijinhun/authlib-injector/wiki). (WIP)
 
-该项目会对所有 API 作出详细说明，并且还会定义一些不属于 Yggdrasil 的 API 。这样做是为了最简化指定 Yggdrasil 服务的流程：只需要填写 Yggdrasil 服务对应的 URL ，就可以使用它。
+## Introduction
 
-如果你是 Yggdrasil 服务端开发者或启动器开发者，或是对本项目感兴趣，请 Watch 本项目，以了解规范最新的发展
+This project aims to:
+ * Provide tools for modding Minecraft for using its customized Yggdrasil services.
+ * Provide technical specifications for customizing Yggdrasil server-side, and launchers that uses those customized services. 
+ * Provide players a consistent experience of non-Mojang, out of game authentication:
+   * Empower players to use any launchers that implemented this specification to login to any Yggdrasil services that implemented this specification.
 
-> 开发者交流 QQ 群：926979364，Telegram 群：[@authlib_injector](https://t.me/authlib_injector)。欢迎启动器或皮肤站开发者加入。普通用户请勿加群，可能会听不懂。
+This project will illustrate all APIs in detail, and it will also define some non-standard Yggdrasil APIs, which is meant for the minimal Yggdrasil setup process: Only the URL of the Yggdrasil service provider is required to use the service.
 
-## 相关项目
+If you're a developer of Yggdrasil server or launcher, or you're interested in this project, please consider watch this project to keep up with the latest development of the specification (Translator's Note: please watch the [original repository](https://github.com/yushijinhun/authlib-injector) instead of this translation).
+
+> Developer QQ Group: 926979364, Telegram Group: [@authlib_injector](https://t.me/authlib_injector). We welcome launcher and skin site developers to join those groups. It is not encouraged for normal users to join, as the chat can be confusing for non-professionals.   
+
+## Related Projects 
  * [yggdrasil-mock](https://github.com/yushijinhun/yggdrasil-mock)
-   * Yggdrasil 服务端规范的参考实现，以及 Yggdrasil API 的测试用例
-   * 基于此项目的 Yggdrasil 服务端演示站点：[auth-demo.yushi.moe](https://github.com/yushijinhun/yggdrasil-mock/wiki/演示站点)
+   * A reference implementation of the Yggdrasil Server-Side Specification, and testcases for Yggdrasil API.
+   * Demo site based on this project: [auth-demo.yushi.moe](https://github.com/yushijinhun/yggdrasil-mock/wiki/演示站点).
  * [BMCLAPI](https://bmclapidoc.bangbang93.com/#api-Mirrors-Mirrors_authlib_injector)
-   * BMCLAPI 为 authlib-injector 下载提供了一个镜像
+   * BMCLAPI provides a download mirror for authlib-injector.
  * [Yggdrasil API for Blessing Skin](https://blessing.netlify.app/yggdrasil-api/)
-   * Blessing Skin 皮肤站的 Yggdrasil 插件
+   * Yggdrasil plugin for Blessing Skin the minecraft skin index.
  * [HMCL](https://github.com/huanghongxun/HMCL)
-   * HMCL v3.x 支持 authlib-injector
+   * HMCL v3.x supports authlib-injector.
  * [BakaXL](https://www.bakaxl.com/)
-   * BakaXL 3.0 支持 authlib-injector
+   * BakaXL 3.0 supports authlib-injector.
  * [LaunchHelper](https://github.com/Codex-in-somnio/LaunchHelper)
-   * 想在 Multicraft 面板服上使用 authlib-injector，可以尝试此项目
+   * For using authlib-injector on Multicraft server manage panel, try this project.
 
-## 推荐的公共验证服务器
+## Recommended Public Authentication Services
  * [LittleSkin](https://littlesk.in/)
  * [Ely.by](https://ely.by/)
 
-## 捐助
-BMCLAPI 为 authlib-injector 提供了下载镜像站。如果您想要支持 authlib-injector 的开发，您可以[捐助 BMCLAPI](https://bmclapidoc.bangbang93.com/)。
+## Donating
+
+If you want to support the future development of authlib-injector, please consider [Donating BMCLAPI](https://bmclapidoc.bangbang93.com/), which provides a download mirror for authlib-injector.
