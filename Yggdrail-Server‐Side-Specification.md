@@ -34,14 +34,14 @@ The following table lists error messages of common exceptions. Unless otherwise 
 **Non-standard** The error message in this situation can only be speculated due to the fact that it is impossible to trigger this exception.
 **Undefined** The term is unspecified and implementation defined.
 
-|异常情况|HTTP状态码|Error|Error Message|
-|--------|----------|-----|------------|
-|一般 HTTP 异常（非业务异常，如 _Not Found_、_Method Not Allowed_）|_未定义_|_该 HTTP 状态对应的 Reason Phrase（于 [HTTP/1.1](https://tools.ietf.org/html/rfc2616#section-6.1.1) 中定义）_|_未定义_|
-|令牌无效|403|ForbiddenOperationException|Invalid token.|
-|密码错误，或短时间内多次登录失败而被暂时禁止登录|403|ForbiddenOperationException|Invalid credentials. Invalid username or password.|
-|试图向一个已经绑定了角色的令牌指定其要绑定的角色|400|IllegalArgumentException|Access token already has a profile assigned.|
-|试图向一个令牌绑定不属于其对应用户的角色 _（非标准）_|403|ForbiddenOperationException|_未定义_|
-|试图使用一个错误的角色加入服务器|403|ForbiddenOperationException|Invalid token.|
+|Situation|HTTP Status Code|Error|Error Message|
+|------------------|----------------|-----|-------------|
+|General HTTP exception (non-business exception, such as _Not Found_, _Method Not Allowed_)|_Undefined_|_The Reason Phrase corresponding to this HTTP status (defined in [HTTP/1.1](https://tools.ietf.org/html/rfc2616#section-6.1.1))_|_Undefined_|
+|Invalid token|403|ForbiddenOperationException|Invalid token.|
+|Incorrect password, or temporarily banned from logging in due to multiple failed login attempts in a short time|403|ForbiddenOperationException|Invalid credentials. Invalid username or password.|
+|Attempt to specify the role to be bound to a token that has already been bound to a role|400|IllegalArgumentException|Access token already has a profile assigned.|
+|Attempt to bind a role to a token that does not belong to its corresponding user _（Non-standard）_|403|ForbiddenOperationException|_Undefined_|
+|Attempt to use an incorrect role to join the server|403|ForbiddenOperationException|Invalid token.|
 
 
 ## 数据格式
