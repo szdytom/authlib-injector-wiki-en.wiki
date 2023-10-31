@@ -14,26 +14,25 @@ All chars use in this standard are encoded with UTF-8.
 
 ## Request and response format
 
-Unless otherwise stated, all requests and responses should be in JSON format，with `Content-Type` header set to `application/json; charset=utf-8`.
+Unless otherwise specified, all requests and responses should be in JSON format，with `Content-Type` header set to `application/json; charset=utf-8`.
 
 All APIs should use the HTTPS protocol.
 
-## Error message format.
+## Error message format
 ```json
 {
-	"error":"a brief description of the error (machine readable)",
-	"errorMessage":"detailed explain of the error (human readable)",
-	"cause":"the cause of the error (optional)"
+	"error":"a brief description of the exception (machine readable)",
+	"errorMessage":"detailed explain of the exception (human readable)",
+	"cause":"the cause of the exception (optional)"
 }
 ```
 
-当遇到本文中已说明的异常情况时，返回的错误信息应符合对应的要求。
+When encountering the exceptions stated in this standard, the error message returned should meet the corresponding requirements.
 
-下表列举了常见异常情况下的错误信息。除特殊说明外，`cause` 一般不包含。
+The following table lists error messages of common exceptions. Unless otherwise specified, `cause` is not used.
 
-**非标准**指由于无法使 Mojang 的 Yggdrasil 服务器触发对应异常，而只能推测该种情况下的错误信息。
-
-**未定义**指该项并没有明确要求。
+**Non-standard** The error message in this situation can only be speculated due to the fact that it is impossible to trigger this exception.
+**Undefined** The term is unspecified and implementation defined.
 
 |异常情况|HTTP状态码|Error|Error Message|
 |--------|----------|-----|------------|
