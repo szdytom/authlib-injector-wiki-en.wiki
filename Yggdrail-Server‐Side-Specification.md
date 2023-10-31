@@ -4,7 +4,7 @@ This page is translated from [Yggdrasil-服务端技术规范](https://github.co
 This document attempts to provide a technical standard for non-official Yggdrasil server implementations.
 
 The behavior of the server defined by this standard can possibly be different to Mojang's server.
-This is, objectively, due to the fact that Mojang's server is closed-source. Thus, we can only speculate its inner logic. A possible difference between our speculation and the fact is unavoidable.
+This is, objectively, due to the fact that Mojang's server is closed-source. Thus, we can only speculate its inner logic, and the more or less non-conformance can be unavoidable.
 However, having a different behavior with Mojang's server will not be a real problem, as long as the client can corretly understand and interact with our server.
 
 # Definitions
