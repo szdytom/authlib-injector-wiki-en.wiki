@@ -1,26 +1,29 @@
-# 概述
-本文旨在为实现 Yggdrasil 服务端提供非官方的技术规范。
+This page is translated from [Yggdrasil-服务端技术规范](https://github.com/yushijinhun/authlib-injector/wiki/Yggdrasil-%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%8A%80%E6%9C%AF%E8%A7%84%E8%8C%83). (WIP)
 
-本规范中所描述的服务端行为不一定与 Mojang 服务端的相同。
-这客观上是因为 Mojang 的服务端是闭源的，我们只能推测其内部逻辑，而所作出的推测难免会与实际存在出入。
-但事实上只要客户端能够正确理解并处理服务端的响应，那么其行为是否与 Mojang 服务端的相同，也就无关紧要了。
+# About this document
+This document attempts to provide a technical standard for non-official Yggdrasil server implementations.
 
-# 基本约定
+The behavior of the server defined by this standard can possibly be different to Mojang's server.
+This is, objectively, due to the fact that Mojang's server is closed-source. Thus, we can only speculate its inner logic. A possible difference between our speculation and the fact is unavoidable.
+However, having a different behavior with Mojang's server will not be a real problem, as long as the client can corretly understand and interact with our server.
 
-## 字符编码
-本文中字符编码一律使用 UTF-8。
+# Definitions
 
-## 请求与响应格式
-若无特殊说明，请求与响应均为 JSON 格式（如果有 body），`Content-Type` 均为 `application/json; charset=utf-8`。
+## Charset
+All chars use in this standard are encoded with UTF-8.
 
-所有 API 都应该使用 HTTPS 协议。
+## Request and response format
 
-## 错误信息格式
-```javascript
+Unless otherwise stated, all requests and responses should be in JSON format，with `Content-Type` header set to `application/json; charset=utf-8`.
+
+All APIs should use the HTTPS protocol.
+
+## Error message format.
+```json
 {
-	"error":"错误的简要描述（机器可读）",
-	"errorMessage":"错误的详细信息（人类可读）",
-	"cause":"该错误的原因（可选）"
+	"error":"a brief description of the error (machine readable)",
+	"errorMessage":"detailed explain of the error (human readable)",
+	"cause":"the cause of the error (optional)"
 }
 ```
 
